@@ -10,7 +10,17 @@ Um lugar pra conversar com quem você conhece e encontrar gente que gosta das me
 
 | Repositório | O que é |
 |---|---|
-| [Yorgute-Design-System](https://github.com/Y-org-ute/Yorgute-Design-System) | **Yorgute DS**: o design system do Yorgute, aberto pra qualquer produto. Brasileiro, pt-BR primeiro e pronto pra IA. Em construção. |
+| [Yorgute-Design-System](https://github.com/Y-org-ute/Yorgute-Design-System) | **Yorgute DS**: o design system do Yorgute, aberto pra qualquer produto. 88 componentes React acessíveis, tokens em DTCG e cinco temas, com o contraste conferido a cada build. Brasileiro, pt-BR primeiro e pronto pra IA. |
+
+## Yorgute DS
+
+[![npm](https://img.shields.io/npm/v/@yorgute/ds?label=%40yorgute%2Fds&color=6d47c0)](https://www.npmjs.com/package/@yorgute/ds) [![npm](https://img.shields.io/npm/v/@yorgute/tokens?label=%40yorgute%2Ftokens&color=6d47c0)](https://www.npmjs.com/package/@yorgute/tokens) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-151515)](https://github.com/Y-org-ute/Yorgute-Design-System/blob/main/LICENSE)
+
+```bash
+npm i @yorgute/ds
+```
+
+Docs, exemplos vivos e o gerador **Crie seu tema** na **[Vitrine](https://ds.yorgute.com)**. O que vem por aí está no [roadmap](https://github.com/Y-org-ute/Yorgute-Design-System/blob/main/ROADMAP.md).
 
 ## Como a gente pensa
 
